@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
-    <loc>https://zaidabualshaar.github.io/ieee-uop/</loc>
+    <loc>https://ieee-uop.github.io/</loc>
     <lastmod>2026-12-05</lastmod>
-    <image:image><image:loc>https://zaidabualshaar.github.io/ieee-uop/assets/img/og-card.jpg</image:loc></image:image>
-    <image:image><image:loc>https://zaidabualshaar.github.io/ieee-uop/assets/img/do-conference.jpg</image:loc></image:image>
-    <image:image><image:loc>https://zaidabualshaar.github.io/ieee-uop/assets/img/do-talk.jpg</image:loc></image:image>
-    <image:image><image:loc>https://zaidabualshaar.github.io/ieee-uop/assets/img/workshop.jpg</image:loc></image:image>
-    <image:image><image:loc>https://zaidabualshaar.github.io/ieee-uop/assets/img/do-hackathon.jpg</image:loc></image:image>
-    <image:image><image:loc>https://zaidabualshaar.github.io/ieee-uop/assets/img/do-prize.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ieee-uop.github.io/assets/img/og-card.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ieee-uop.github.io/assets/img/do-conference.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ieee-uop.github.io/assets/img/do-talk.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ieee-uop.github.io/assets/img/workshop.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ieee-uop.github.io/assets/img/do-hackathon.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ieee-uop.github.io/assets/img/do-prize.jpg</image:loc></image:image>
     <video:video>
-      <video:thumbnail_loc>https://zaidabualshaar.github.io/ieee-uop/assets/img/og-card.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://ieee-uop.github.io/assets/img/og-card.jpg</video:thumbnail_loc>
       <video:title>IEEE UoP Student Branch — فيديو تعريفي</video:title>
       <video:description>فيديو قصير عن IEEE وفرعها الطلابي في جامعة البترا: مؤتمرات، محاضرات، دورات، ورشات، هاكاثونات وجوائز.</video:description>
-      <video:content_loc>https://zaidabualshaar.github.io/ieee-uop/assets/video/ieee-uop.mp4</video:content_loc>
+      <video:content_loc>https://ieee-uop.github.io/assets/video/ieee-uop.mp4</video:content_loc>
       <video:duration>28</video:duration>
       <video:publication_date>2026-12-04</video:publication_date>
     </video:video>

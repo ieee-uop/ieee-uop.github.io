@@ -5,6 +5,6 @@ From: Amman, Jordan
 
 /* SITE */
 For: IEEE University of Petra Student Branch
-Source: https://github.com/ZaidAbuAlshaar/ieee-uop
+Source: https://github.com/ieee-uop/ieee-uop.github.io
 Standards: HTML5, CSS3, schema.org JSON-LD
 Last update: 2026/12/05

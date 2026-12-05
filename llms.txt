@@ -26,7 +26,7 @@ Source: https://www.ieee.org/membership/join
 IEEE is the world's largest technical professional organization, dedicated to advancing technology for the benefit of humanity: 533,000+ members in 190+ countries, 3,759 student branches, 39 technical societies, 7M+ documents in IEEE Xplore, 2,000+ conferences and events a year.
 
 ## Pages
-- This page: https://zaidabualshaar.github.io/ieee-uop/
+- This page: https://ieee-uop.github.io/
 - Branch achievements: https://uop.ieeejordan.org/en/achievements
 - Branch events archive: https://uop.ieeejordan.org/en/events
 - Branch projects: https://uop.ieeejordan.org/en/projects

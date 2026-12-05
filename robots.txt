@@ -16,4 +16,4 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://zaidabualshaar.github.io/ieee-uop/sitemap.xml
+Sitemap: https://ieee-uop.github.io/sitemap.xml

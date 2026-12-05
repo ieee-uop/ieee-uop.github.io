@@ -1,6 +1,6 @@
 # IEEE University of Petra Student Branch
 
-Website: https://zaidabualshaar.github.io/ieee-uop/
+Website: https://ieee-uop.github.io/
 
 A one-page, mobile-first site for the branch (Arabic first, English toggle): an intro video, what IEEE is, why join as a student, how to join, and how to reach the branch (its WhatsApp community).
 
