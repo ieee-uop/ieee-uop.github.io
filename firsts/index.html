@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#0C2F57">
 <meta property="og:title" content="باج الأوائل · IEEE UoP The Firsts">
 <meta property="og:description" content="اعمل باج الأوائل تبعك ونزّله ستوري. متاح لحد 31/12.">
-<meta property="og:image" content="https://ieee-uop.github.io/firsts/og-firsts.jpg">
+<meta property="og:image" content="https://ieee-uop.github.io/firsts/og-firsts.jpg?v=2">
 <meta property="og:url" content="https://ieee-uop.github.io/firsts/">
 <meta property="og:type" content="website">
 <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32">
@@ -63,6 +63,11 @@ html.is-closed .closed{display:block}
 .sheet img{max-height:70vh;max-width:100%;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 .sheet p{color:#fff;text-align:center;font-size:16px;margin:14px 0 0;max-width:360px}
 .sheet .btn{max-width:360px}
+.styles{display:flex;gap:10px;margin-bottom:16px}
+.styles button{all:unset;box-sizing:border-box;cursor:pointer;flex:1;display:flex;align-items:center;gap:10px;border:2px solid #DCCFB4;border-radius:14px;padding:8px 10px;font-size:17px;font-weight:800;color:var(--ink);background:#fff}
+.styles button[aria-pressed="true"]{border-color:var(--ink);background:var(--yellow)}
+.styles button:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.styles canvas{width:40px;height:71px;border-radius:6px;flex:none;box-shadow:0 2px 6px rgba(0,0,0,.25)}
 [hidden]{display:none!important}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (prefers-reduced-motion:no-preference){.preview{transition:transform .25s}.preview.pulse{transform:scale(1.02)}}
@@ -85,6 +90,11 @@ html.is-closed .closed{display:block}
   <div class="preview open-only"><canvas id="badge" width="1080" height="1920" role="img" aria-label="Badge preview"></canvas></div>
 
   <div class="form open-only">
+    <span class="f" id="styleLabel" data-t="styleLabel">اختار الشكل</span>
+    <div class="styles" role="group" aria-labelledby="styleLabel">
+      <button type="button" data-style="medal" aria-pressed="true"><canvas width="108" height="192" aria-hidden="true"></canvas><span data-t="medal">ميدالية</span></button>
+      <button type="button" data-style="card" aria-pressed="false"><canvas width="108" height="192" aria-hidden="true"></canvas><span data-t="card">كرت</span></button>
+    </div>
     <label class="f" for="name" data-t="nameLabel">اسمك</label>
     <input id="name" type="text" maxlength="26" autocomplete="name" enterkeyhint="done" placeholder="مثلًا: ليث أحمد">
     <div class="row">
@@ -92,13 +102,13 @@ html.is-closed .closed{display:block}
       <input id="photo" class="sr" type="file" accept="image/*">
       <button type="button" class="link" id="nophoto" hidden data-t="remove">شيل الصورة</button>
     </div>
-    <p class="note" data-t="privacy">بدون صورة بيطلع أول حرف من اسمك. الاسم والصورة ما بيطلعوا من تلفونك، ما بنحفظ إشي.</p>
+    <p class="note" data-t="privacy">الصورة اختيارية. الاسم والصورة ما بيطلعوا من تلفونك، ما بنحفظ إشي.</p>
   </div>
 
   <button type="button" class="btn primary open-only" id="share" data-t="share">نزّله ستوري</button>
   <button type="button" class="btn secondary open-only" id="save" data-t="save">احفظ الصورة</button>
 
-  <div class="tip open-only" data-t="tip">لما تنزّله ستوري، اعملنا منشن <b>@ieee.uop</b> وابعتلنا رقمك برسالة على إنستغرام، وبنضيفك على جروب <b>الأوائل</b> 💙</div>
+  <div class="tip open-only" data-t="tip">لما تنزّله ستوري، اعملنا منشن <b>@ieee.uop</b> وبنسجّل اسمك عنا 💙</div>
 
   <div class="closed">
     <h2 data-t="closedTitle">باج الأوائل سكّر</h2>
@@ -116,37 +126,42 @@ html.is-closed .closed{display:block}
   <button type="button" class="btn secondary" id="closeSheet" data-t="done">تمام</button>
 </div>
 
-<script src="badge.js?v=4"></script>
+<script src="badge.js?v=7"></script>
 <script>
 (function(){
   "use strict";
   var UI={
-    ar:{title:'<span>باج الأوائل</span>',sub:'اعمل الباج تبعك بثواني، ونزّله ستوري',chip:'متاح لحد 31/12 بس',nameLabel:'اسمك',ph:'مثلًا: ليث أحمد',
-      photo:'أضف صورتك (اختياري)',remove:'شيل الصورة',privacy:'بدون صورة بيطلع أول حرف من اسمك. الاسم والصورة ما بيطلعوا من تلفونك، ما بنحفظ إشي.',
-      share:'نزّله ستوري',save:'احفظ الصورة',tip:'لما تنزّله ستوري، اعملنا منشن <b>@ieee.uop</b> وابعتلنا رقمك برسالة على إنستغرام، وبنضيفك على جروب <b>الأوائل</b> 💙',
+    ar:{title:'<span>باج الأوائل</span>',sub:'اعمل الباج تبعك بثواني، ونزّله ستوري',chip:'متاح لحد 31/12 بس',styleLabel:'اختار الشكل',medal:'ميدالية',card:'كرت',nameLabel:'اسمك',ph:'مثلًا: ليث أحمد',
+      photo:'أضف صورتك (اختياري)',remove:'شيل الصورة',privacy:'الصورة اختيارية. الاسم والصورة ما بيطلعوا من تلفونك، ما بنحفظ إشي.',
+      share:'نزّله ستوري',save:'احفظ الصورة',tip:'لما تنزّله ستوري، اعملنا منشن <b>@ieee.uop</b> وبنسجّل اسمك عنا 💙',
       closedTitle:'باج الأوائل سكّر',closedText:'كان متاح لحد 31/12/2026. بس المجتمع لسا مفتوح، وأهلًا فيك بأي وقت.',closedBtn:'روح على موقع الفرع',back:'موقع IEEE UoP',
       sheetText:'اضغط مطوّل على الصورة واختار «حفظ»، وبعدين نزّلها ستوري من إنستغرام.',download:'تنزيل',done:'تمام',needName:'اكتب اسمك أول'},
-    en:{title:'<span>The Firsts</span> badge',sub:'Make your badge in seconds and post it to your story',chip:'Open until 31/12 only',nameLabel:'Your name',ph:'e.g. Laith Ahmad',
-      photo:'Add your photo (optional)',remove:'Remove photo',privacy:'No photo? We use the first letter of your name. Your name and photo never leave your phone; nothing is saved.',
-      share:'Post to story',save:'Save image',tip:'When you post it, mention <b>@ieee.uop</b> and send us your number in an Instagram message; we will add you to <b>The Firsts</b> group 💙',
+    en:{title:'<span>The Firsts</span> badge',sub:'Make your badge in seconds and post it to your story',chip:'Open until 31/12 only',styleLabel:'Pick a style',medal:'Medal',card:'Card',nameLabel:'Your name',ph:'e.g. Laith Ahmad',
+      photo:'Add your photo (optional)',remove:'Remove photo',privacy:'The photo is optional. Your name and photo never leave your phone; nothing is saved.',
+      share:'Post to story',save:'Save image',tip:'When you post it, mention <b>@ieee.uop</b> and we&#39;ll note your name 💙',
       closedTitle:'The Firsts badge is closed',closedText:'It was open until 31/12/2026. The community is still open, and you are always welcome.',closedBtn:'Go to the branch site',back:'IEEE UoP site',
       sheetText:'Press and hold the image and choose “Save”, then post it to your Instagram story.',download:'Download',done:'Done',needName:'Type your name first'}
   };
   var q=new URLSearchParams(location.search);
-  var state={lang:q.get('lang')==='en'?'en':'ar',name:q.get('name')||'',photo:null};
+  var state={lang:q.get('lang')==='en'?'en':'ar',style:q.get('style')==='card'?'card':'medal',name:q.get('name')||'',photo:null};
   var cv=document.getElementById('badge'),ctx=cv.getContext('2d'),nameI=document.getElementById('name');
-  var assets={logo:null,treasury:null};
+  var assets={logo:null,treasury:null,medal:null};
   if(new Date()>=FirstsBadge.CLOSE) document.documentElement.classList.add('is-closed');
 
   function load(src){return new Promise(function(res){var i=new Image();i.onload=function(){res(i)};i.onerror=function(){res(null)};i.src=src;});}
-  function render(){FirstsBadge.draw(ctx,{name:state.name,photo:state.photo,lang:state.lang,logo:assets.logo,treasury:assets.treasury});}
+  function opts(style,withUser){return {style:style,name:withUser?state.name:'',photo:withUser?state.photo:null,lang:state.lang,logo:assets.logo,treasury:assets.treasury,medal:assets.medal};}
+  function render(){FirstsBadge.draw(ctx,opts(state.style,true));}
+  var styleBtns=document.querySelectorAll('.styles button'),thumbBuf=document.createElement('canvas');thumbBuf.width=1080;thumbBuf.height=1920;
+  function thumbs(){styleBtns.forEach(function(b){FirstsBadge.draw(thumbBuf.getContext('2d'),opts(b.dataset.style,false));b.querySelector('canvas').getContext('2d').drawImage(thumbBuf,0,0,108,192);});}
+  function setStyle(s){state.style=s;styleBtns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.style===s?'true':'false');});render();}
+  styleBtns.forEach(function(b){b.addEventListener('click',function(){setStyle(b.dataset.style);});});
   function setLang(l){
     state.lang=l;var t=UI[l];
     document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
     document.querySelectorAll('[data-t]').forEach(function(el){var k=el.getAttribute('data-t');if(t[k]!=null)el.innerHTML=t[k];});
     nameI.placeholder=t.ph;
     document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false');});
-    render();
+    thumbs();setStyle(state.style);
   }
   document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang);});});
   nameI.value=state.name;
@@ -183,9 +198,9 @@ html.is-closed .closed{display:block}
   document.getElementById('save').addEventListener('click',function(){if(needName())return;blob().then(openSheet);});
 
   Promise.all([
-    load('../assets/img/logo-uop-sb.png'),load('../assets/img/treasury.png'),
+    load('../assets/img/logo-uop-sb.png'),load('../assets/img/treasury.png'),load('medal.jpg'),
     document.fonts?Promise.all([document.fonts.load('800 40px BadgeBaloo','أب'),document.fonts.load('600 40px BadgeBaloo','أب'),document.fonts.load('700 40px BadgeRuqaa','أب')]).catch(function(){}):null
-  ]).then(function(r){assets.logo=r[0];assets.treasury=r[1];setLang(state.lang);});
+  ]).then(function(r){assets.logo=r[0];assets.treasury=r[1];assets.medal=r[2];setLang(state.lang);});
   setLang(state.lang);
 })();
 </script>
