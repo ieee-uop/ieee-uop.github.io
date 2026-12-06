@@ -13,11 +13,15 @@
 <meta property="og:url" content="https://ieee-uop.github.io/firsts/">
 <meta property="og:type" content="website">
 <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32">
+<link rel="preload" href="../assets/fonts/readex-pro-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/baloo-bhaijaan-2-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/aref-ruqaa-700.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:BadgeBaloo;src:url(../assets/fonts/baloo-bhaijaan-2-600.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:BadgeBaloo;src:url(../assets/fonts/baloo-bhaijaan-2-800.woff2) format("woff2");font-weight:800;font-display:swap}
+/* Arabic letters use Readex Pro (clear, separate dots: Baloo ExtraBold glues the dot of ز to the letter); Latin stays Baloo */
+@font-face{font-family:BadgeBaloo;src:url(../assets/fonts/readex-pro-arabic-600-normal.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:BadgeBaloo;src:url(../assets/fonts/readex-pro-arabic-700-normal.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:BadgeBaloo;src:url(../assets/fonts/baloo-bhaijaan-2-600.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0000-05FF,U+2000-200B,U+2012-204E,U+2050-2BFF}
+@font-face{font-family:BadgeBaloo;src:url(../assets/fonts/baloo-bhaijaan-2-800.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0000-05FF,U+2000-200B,U+2012-204E,U+2050-2BFF}
 @font-face{font-family:BadgeRuqaa;src:url(../assets/fonts/aref-ruqaa-700.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{--navy:#0C2F57;--deep:#0A2747;--paper:#F4ECD8;--ink:#172B4D;--yellow:#F6C445;--muted:#6F6450}
 *{box-sizing:border-box}
@@ -126,7 +130,7 @@ html.is-closed .closed{display:block}
   <button type="button" class="btn secondary" id="closeSheet" data-t="done">تمام</button>
 </div>
 
-<script src="badge.js?v=8"></script>
+<script src="badge.js?v=9"></script>
 <script>
 (function(){
   "use strict";
@@ -199,7 +203,7 @@ html.is-closed .closed{display:block}
 
   Promise.all([
     load('../assets/img/logo-uop-sb.png'),load('../assets/img/treasury.png'),
-    document.fonts?Promise.all([document.fonts.load('800 40px BadgeBaloo','أب'),document.fonts.load('600 40px BadgeBaloo','أب'),document.fonts.load('700 40px BadgeRuqaa','أب')]).catch(function(){}):null
+    document.fonts?Promise.all([document.fonts.load('800 40px BadgeBaloo','أب Ab'),document.fonts.load('600 40px BadgeBaloo','أب Ab'),document.fonts.load('700 40px BadgeRuqaa','أب')]).catch(function(){}):null
   ]).then(function(r){assets.logo=r[0];assets.treasury=r[1];setLang(state.lang);});
   // the medal photo arrives on its own (and is retried once), so a slow or failed request never blocks the page
   (function getMedal(tries){load('medal-v7.jpg'+(tries?'?r='+Date.now():'')).then(function(img){if(img){assets.medal=img;thumbs();render();}else if(!tries)setTimeout(function(){getMedal(1);},800);});})(0);
