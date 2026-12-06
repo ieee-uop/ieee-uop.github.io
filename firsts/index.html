@@ -126,7 +126,7 @@ html.is-closed .closed{display:block}
   <button type="button" class="btn secondary" id="closeSheet" data-t="done">تمام</button>
 </div>
 
-<script src="badge.js?v=7"></script>
+<script src="badge.js?v=8"></script>
 <script>
 (function(){
   "use strict";
@@ -198,9 +198,11 @@ html.is-closed .closed{display:block}
   document.getElementById('save').addEventListener('click',function(){if(needName())return;blob().then(openSheet);});
 
   Promise.all([
-    load('../assets/img/logo-uop-sb.png'),load('../assets/img/treasury.png'),load('medal.jpg'),
+    load('../assets/img/logo-uop-sb.png'),load('../assets/img/treasury.png'),
     document.fonts?Promise.all([document.fonts.load('800 40px BadgeBaloo','أب'),document.fonts.load('600 40px BadgeBaloo','أب'),document.fonts.load('700 40px BadgeRuqaa','أب')]).catch(function(){}):null
-  ]).then(function(r){assets.logo=r[0];assets.treasury=r[1];assets.medal=r[2];setLang(state.lang);});
+  ]).then(function(r){assets.logo=r[0];assets.treasury=r[1];setLang(state.lang);});
+  // the medal photo arrives on its own (and is retried once), so a slow or failed request never blocks the page
+  (function getMedal(tries){load('medal-v7.jpg'+(tries?'?r='+Date.now():'')).then(function(img){if(img){assets.medal=img;thumbs();render();}else if(!tries)setTimeout(function(){getMedal(1);},800);});})(0);
   setLang(state.lang);
 })();
 </script>
