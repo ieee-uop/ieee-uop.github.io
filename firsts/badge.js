@@ -18,10 +18,10 @@
       cls: "دفعة 12/2026", strap: "IEEE UoP  •  الأوائل  •  THE FIRSTS  •  ", placeholder: "اسمك هون"
     },
     en: {
-      dir: "ltr", tag: "THE FIRSTS", welcome: "Welcome aboard", line: "One of The Firsts of IEEE UoP",
+      dir: "ltr", tag: "THE FIRSTS", welcome: "Welcome aboard", line: "One of The Firsts · IEEE UoP Community",
       claim: "Part of IEEE, the world’s largest technical\nprofessional organization",
       ctaQ: "Want to be one of The Firsts?", ctaWhen: "Until 31/12", cta: "Make yours:  ieee-uop.github.io/firsts",
-      cls: "Class of 12/2026", strap: "IEEE UoP  •  THE FIRSTS  •  الأوائل  •  ", placeholder: "Your name"
+      cls: "Joined 12/2026", strap: "IEEE UoP  •  THE FIRSTS  •  الأوائل  •  ", placeholder: "Your name"
     }
   };
 
