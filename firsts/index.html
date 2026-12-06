@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>باج الأوائل · IEEE UoP The Firsts</title>
+<meta name="description" content="اعمل باج الأوائل تبعك من مجتمع IEEE UoP ونزّله ستوري. متاح لحد 31/12/2026.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0C2F57">
+<meta property="og:title" content="باج الأوائل · IEEE UoP The Firsts">
+<meta property="og:description" content="اعمل باج الأوائل تبعك ونزّله ستوري. متاح لحد 31/12.">
+<meta property="og:image" content="https://ieee-uop.github.io/firsts/og-firsts.jpg">
+<meta property="og:url" content="https://ieee-uop.github.io/firsts/">
+<meta property="og:type" content="website">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32">
+<link rel="preload" href="../assets/fonts/baloo-bhaijaan-2-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/aref-ruqaa-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:BadgeBaloo;src:url(../assets/fonts/baloo-bhaijaan-2-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:BadgeBaloo;src:url(../assets/fonts/baloo-bhaijaan-2-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:BadgeRuqaa;src:url(../assets/fonts/aref-ruqaa-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--navy:#0C2F57;--deep:#0A2747;--paper:#F4ECD8;--ink:#172B4D;--yellow:#F6C445;--muted:#6F6450}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;color:#fff;font-family:BadgeBaloo,system-ui,sans-serif;font-weight:600;
+ background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cpath d='M0 .5H120M.5 0V120' stroke='%233E78C9' stroke-opacity='.45' stroke-width='2' fill='none'/%3E%3C/svg%3E")}
+.wrap{max-width:460px;margin:0 auto;padding:22px 18px calc(28px + env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header img{height:40px;width:auto}
+.lang{display:flex;background:rgba(255,255,255,.1);border-radius:999px;padding:4px}
+.lang button{all:unset;cursor:pointer;padding:6px 14px;border-radius:999px;font-size:15px;color:#cfe0f5}
+.lang button[aria-pressed="true"]{background:var(--yellow);color:var(--ink);font-weight:800}
+h1{font-family:BadgeRuqaa;font-weight:700;font-size:54px;line-height:1.15;margin:22px 0 2px;text-align:center}
+html[lang="en"] h1{font-family:BadgeBaloo;font-weight:800;font-size:40px}
+h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58%,var(--yellow) 88%,transparent 88%);color:#fff;padding:0 6px}
+.sub{text-align:center;color:#d6e3f3;font-size:17px;margin:4px 0 0}
+.chip{display:block;width:max-content;margin:12px auto 0;background:rgba(246,196,69,.16);color:var(--yellow);border:1.5px solid rgba(246,196,69,.55);border-radius:999px;padding:4px 14px;font-size:14px}
+.preview{margin:20px auto 0;width:min(70vw,300px);aspect-ratio:9/16;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45);background:var(--deep)}
+.preview canvas{width:100%;height:100%;display:block}
+.form{background:var(--paper);color:var(--ink);border-radius:22px;padding:20px 18px;margin-top:22px;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+label.f{display:block;font-size:15px;color:var(--muted);margin-bottom:6px}
+input[type=text]{width:100%;font:inherit;font-size:20px;font-weight:800;color:var(--ink);background:#fff;border:2px solid #DCCFB4;border-radius:14px;padding:12px 14px;outline:none}
+input[type=text]:focus{border-color:var(--ink)}
+.row{display:flex;gap:10px;margin-top:14px;align-items:center;flex-wrap:wrap}
+.ghost{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;border:2px dashed #BBAE8E;border-radius:14px;padding:10px 14px;font-size:16px;color:var(--ink)}
+.ghost:focus-visible,.btn:focus-visible,.lang button:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.link{all:unset;cursor:pointer;font-size:15px;color:#8A3B2E;text-decoration:underline}
+.note{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border-radius:16px;padding:15px 18px;font-size:19px;font-weight:800;margin-top:14px;text-align:center}
+.btn.primary{background:var(--yellow);color:var(--ink);box-shadow:0 6px 0 #C79A2A}
+.btn.primary:active{transform:translateY(3px);box-shadow:0 3px 0 #C79A2A}
+.btn.secondary{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+.tip{margin-top:18px;background:rgba(255,255,255,.07);border-radius:16px;padding:14px 16px;font-size:15.5px;color:#e4edf8;line-height:1.6}
+.tip b{color:var(--yellow)}
+footer{text-align:center;margin-top:24px;font-size:14px;color:#a9bfdc}
+footer a{color:#fff}
+.closed{display:none;background:var(--paper);color:var(--ink);border-radius:22px;padding:24px 20px;margin-top:24px;text-align:center}
+.closed h2{font-family:BadgeRuqaa;font-size:40px;margin:0 0 8px}
+html.is-closed .open-only{display:none}
+html.is-closed .closed{display:block}
+.sheet{position:fixed;inset:0;background:rgba(5,15,30,.95);display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px;z-index:10}
+.sheet.on{display:flex}
+.sheet img{max-height:70vh;max-width:100%;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.sheet p{color:#fff;text-align:center;font-size:16px;margin:14px 0 0;max-width:360px}
+.sheet .btn{max-width:360px}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:no-preference){.preview{transition:transform .25s}.preview.pulse{transform:scale(1.02)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="../assets/img/logo-uop-sb-white.png" alt="IEEE University of Petra Student Branch" width="125" height="40">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ar" aria-pressed="true">عربي</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <h1 data-t="title"><span>باج الأوائل</span></h1>
+  <p class="sub" data-t="sub">اعمل الباج تبعك بثواني، ونزّله ستوري</p>
+  <span class="chip open-only" data-t="chip">متاح لحد 31/12 بس</span>
+
+  <div class="preview open-only"><canvas id="badge" width="1080" height="1920" role="img" aria-label="Badge preview"></canvas></div>
+
+  <div class="form open-only">
+    <label class="f" for="name" data-t="nameLabel">اسمك</label>
+    <input id="name" type="text" maxlength="26" autocomplete="name" enterkeyhint="done" placeholder="مثلًا: ليث أحمد">
+    <div class="row">
+      <label class="ghost" for="photo"><span aria-hidden="true">📷</span><span data-t="photo">أضف صورتك (اختياري)</span></label>
+      <input id="photo" class="sr" type="file" accept="image/*">
+      <button type="button" class="link" id="nophoto" hidden data-t="remove">شيل الصورة</button>
+    </div>
+    <p class="note" data-t="privacy">بدون صورة بيطلع أول حرف من اسمك. الاسم والصورة ما بيطلعوا من تلفونك، ما بنحفظ إشي.</p>
+  </div>
+
+  <button type="button" class="btn primary open-only" id="share" data-t="share">نزّله ستوري</button>
+  <button type="button" class="btn secondary open-only" id="save" data-t="save">احفظ الصورة</button>
+
+  <div class="tip open-only" data-t="tip">لما تنزّله ستوري، اعملنا منشن <b>@ieee.uop</b> وبنعيد ننشره عندنا، وبنضيفك على جروب <b>الأوائل</b> 💙</div>
+
+  <div class="closed">
+    <h2 data-t="closedTitle">باج الأوائل سكّر</h2>
+    <p data-t="closedText">كان متاح لحد 31/12/2026. بس المجتمع لسا مفتوح، وأهلًا فيك بأي وقت.</p>
+    <a class="btn primary" href="../" data-t="closedBtn">روح على موقع الفرع</a>
+  </div>
+
+  <footer><a href="../" data-t="back">موقع IEEE UoP</a> · @ieee.uop</footer>
+</div>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetText">
+  <img id="sheetImg" alt="">
+  <p id="sheetText" data-t="sheetText">اضغط مطوّل على الصورة واختار «حفظ»، وبعدين نزّلها ستوري من إنستغرام.</p>
+  <a class="btn primary" id="dl" download="ieee-uop-the-firsts.png" data-t="download">تنزيل</a>
+  <button type="button" class="btn secondary" id="closeSheet" data-t="done">تمام</button>
+</div>
+
+<script src="badge.js?v=2"></script>
+<script>
+(function(){
+  "use strict";
+  var UI={
+    ar:{title:'<span>باج الأوائل</span>',sub:'اعمل الباج تبعك بثواني، ونزّله ستوري',chip:'متاح لحد 31/12 بس',nameLabel:'اسمك',ph:'مثلًا: ليث أحمد',
+      photo:'أضف صورتك (اختياري)',remove:'شيل الصورة',privacy:'بدون صورة بيطلع أول حرف من اسمك. الاسم والصورة ما بيطلعوا من تلفونك، ما بنحفظ إشي.',
+      share:'نزّله ستوري',save:'احفظ الصورة',tip:'لما تنزّله ستوري، اعملنا منشن <b>@ieee.uop</b> وبنعيد ننشره عندنا، وبنضيفك على جروب <b>الأوائل</b> 💙',
+      closedTitle:'باج الأوائل سكّر',closedText:'كان متاح لحد 31/12/2026. بس المجتمع لسا مفتوح، وأهلًا فيك بأي وقت.',closedBtn:'روح على موقع الفرع',back:'موقع IEEE UoP',
+      sheetText:'اضغط مطوّل على الصورة واختار «حفظ»، وبعدين نزّلها ستوري من إنستغرام.',download:'تنزيل',done:'تمام',needName:'اكتب اسمك أول'},
+    en:{title:'<span>The Firsts</span> badge',sub:'Make your badge in seconds and post it to your story',chip:'Open until 31/12 only',nameLabel:'Your name',ph:'e.g. Laith Ahmad',
+      photo:'Add your photo (optional)',remove:'Remove photo',privacy:'No photo? We use the first letter of your name. Your name and photo never leave your phone; nothing is saved.',
+      share:'Post to story',save:'Save image',tip:'When you post it, mention <b>@ieee.uop</b>. We will reshare it and add you to <b>The Firsts</b> group 💙',
+      closedTitle:'The Firsts badge is closed',closedText:'It was open until 31/12/2026. The community is still open, and you are always welcome.',closedBtn:'Go to the branch site',back:'IEEE UoP site',
+      sheetText:'Press and hold the image and choose “Save”, then post it to your Instagram story.',download:'Download',done:'Done',needName:'Type your name first'}
+  };
+  var q=new URLSearchParams(location.search);
+  var state={lang:q.get('lang')==='en'?'en':'ar',name:q.get('name')||'',photo:null};
+  var cv=document.getElementById('badge'),ctx=cv.getContext('2d'),nameI=document.getElementById('name');
+  var assets={logo:null,treasury:null};
+  if(new Date()>=FirstsBadge.CLOSE && q.get('preview')!=='1') document.documentElement.classList.add('is-closed');
+
+  function load(src){return new Promise(function(res){var i=new Image();i.onload=function(){res(i)};i.onerror=function(){res(null)};i.src=src;});}
+  function render(){FirstsBadge.draw(ctx,{name:state.name,photo:state.photo,lang:state.lang,logo:assets.logo,treasury:assets.treasury});}
+  function setLang(l){
+    state.lang=l;var t=UI[l];
+    document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
+    document.querySelectorAll('[data-t]').forEach(function(el){var k=el.getAttribute('data-t');if(t[k]!=null)el.innerHTML=t[k];});
+    nameI.placeholder=t.ph;
+    document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false');});
+    render();
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang);});});
+  nameI.value=state.name;
+  nameI.addEventListener('input',function(){state.name=nameI.value;render();});
+
+  var photoI=document.getElementById('photo'),noPhoto=document.getElementById('nophoto');
+  photoI.addEventListener('change',function(){
+    var f=photoI.files&&photoI.files[0];if(!f)return;
+    var url=URL.createObjectURL(f);
+    load(url).then(function(img){
+      if(!img)return;
+      // shrink big phone photos once, so drawing stays fast
+      var m=900,s=Math.min(1,m/Math.max(img.width,img.height)),c=document.createElement('canvas');
+      c.width=Math.round(img.width*s);c.height=Math.round(img.height*s);c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+      URL.revokeObjectURL(url);state.photo=c;noPhoto.hidden=false;render();
+    });
+  });
+  noPhoto.addEventListener('click',function(){state.photo=null;photoI.value='';noPhoto.hidden=true;render();});
+
+  function blob(){return new Promise(function(res){cv.toBlob(res,'image/png');});}
+  function needName(){if(state.name.trim())return false;nameI.focus();nameI.placeholder=UI[state.lang].needName;return true;}
+  var sheet=document.getElementById('sheet'),sheetImg=document.getElementById('sheetImg'),dl=document.getElementById('dl'),lastUrl=null;
+  function openSheet(b){if(lastUrl)URL.revokeObjectURL(lastUrl);lastUrl=URL.createObjectURL(b);sheetImg.src=lastUrl;dl.href=lastUrl;sheet.classList.add('on');}
+  document.getElementById('closeSheet').addEventListener('click',function(){sheet.classList.remove('on');});
+  document.getElementById('share').addEventListener('click',function(){
+    if(needName())return;
+    blob().then(function(b){
+      var file=new File([b],'ieee-uop-the-firsts.png',{type:'image/png'});
+      if(navigator.canShare&&navigator.canShare({files:[file]})){
+        navigator.share({files:[file]}).catch(function(e){if(e&&e.name!=='AbortError')openSheet(b);});
+      }else openSheet(b);
+    });
+  });
+  document.getElementById('save').addEventListener('click',function(){if(needName())return;blob().then(openSheet);});
+
+  Promise.all([
+    load('../assets/img/logo-uop-sb.png'),load('../assets/img/treasury.png'),
+    document.fonts?Promise.all([document.fonts.load('800 40px BadgeBaloo','أب'),document.fonts.load('600 40px BadgeBaloo','أب'),document.fonts.load('700 40px BadgeRuqaa','أب')]).catch(function(){}):null
+  ]).then(function(r){assets.logo=r[0];assets.treasury=r[1];setLang(state.lang);});
+  setLang(state.lang);
+})();
+</script>
+</body>
+</html>
