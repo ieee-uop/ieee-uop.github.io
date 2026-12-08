@@ -5,6 +5,7 @@
 ## Key facts
 - Name: IEEE Student Branch — University of Petra (also: IEEE UoP, IEEE UoP Student Branch, فرع IEEE الطلابي في جامعة البترا)
 - Where: University of Petra, Amman, Jordan (https://www.uop.edu.jo/)
+- Branch code: STB10115 (as listed on https://uop.ieeejordan.org)
 - Part of: IEEE Jordan Section (https://jordan.ieee.org/), IEEE Region 8
 - What the branch does: conferences, talks, courses, workshops, hackathons and competitions, and prizes
 - Instagram: https://www.instagram.com/ieee.uop/
@@ -27,6 +28,7 @@ IEEE is the world's largest technical professional organization, dedicated to ad
 
 ## Pages
 - This page: https://ieee-uop.github.io/
+- The Firsts badge maker (temporary, open until 31/12/2026): https://ieee-uop.github.io/firsts/
 - Branch achievements: https://uop.ieeejordan.org/en/achievements
 - Branch events archive: https://uop.ieeejordan.org/en/events
 - Branch projects: https://uop.ieeejordan.org/en/projects

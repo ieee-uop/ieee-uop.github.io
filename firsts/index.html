@@ -12,6 +12,14 @@
 <meta property="og:image" content="https://ieee-uop.github.io/firsts/og-firsts.jpg?v=2">
 <meta property="og:url" content="https://ieee-uop.github.io/firsts/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="IEEE UoP Student Branch">
+<meta property="og:locale" content="ar_JO">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="باج الأوائل من مجتمع IEEE UoP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ieee-uop.github.io/firsts/">
+<script>try{if(new URLSearchParams(location.search).get('lang')==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr';}}catch(e){}</script>
 <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32">
 <link rel="preload" href="../assets/fonts/readex-pro-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/baloo-bhaijaan-2-800.woff2" as="font" type="font/woff2" crossorigin>
@@ -38,6 +46,7 @@ h1{font-family:BadgeRuqaa;font-weight:700;font-size:54px;line-height:1.15;margin
 html[lang="en"] h1{font-family:BadgeBaloo;font-weight:800;font-size:40px}
 h1 span{background:linear-gradient(transparent 58%,var(--yellow) 58%,var(--yellow) 88%,transparent 88%);color:#fff;padding:0 6px}
 .sub{text-align:center;color:#d6e3f3;font-size:17px;margin:4px 0 0}
+html[lang="ar"] .sub{margin-top:18px}
 .chip{display:block;width:max-content;margin:12px auto 0;background:rgba(246,196,69,.16);color:var(--yellow);border:1.5px solid rgba(246,196,69,.55);border-radius:999px;padding:4px 14px;font-size:14px}
 .preview{margin:20px auto 0;width:min(70vw,300px);aspect-ratio:9/16;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45);background:var(--deep)}
 .preview canvas{width:100%;height:100%;display:block}
@@ -47,7 +56,7 @@ input[type=text]{width:100%;font:inherit;font-size:20px;font-weight:800;color:va
 input[type=text]:focus{border-color:var(--ink)}
 .row{display:flex;gap:10px;margin-top:14px;align-items:center;flex-wrap:wrap}
 .ghost{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;border:2px dashed #BBAE8E;border-radius:14px;padding:10px 14px;font-size:16px;color:var(--ink)}
-.ghost:focus-visible,.btn:focus-visible,.lang button:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.row:has(#photo:focus-visible) .ghost,.ghost:focus-visible,.btn:focus-visible,.lang button:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
 .link{all:unset;cursor:pointer;font-size:15px;color:#8A3B2E;text-decoration:underline}
 .note{font-size:13.5px;color:var(--muted);margin:10px 0 0}
 .btn{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border-radius:16px;padding:15px 18px;font-size:19px;font-weight:800;margin-top:14px;text-align:center}
@@ -57,7 +66,8 @@ input[type=text]:focus{border-color:var(--ink)}
 .tip{margin-top:18px;background:rgba(255,255,255,.07);border-radius:16px;padding:14px 16px;font-size:15.5px;color:#e4edf8;line-height:1.6}
 .tip b{color:var(--yellow)}
 footer{text-align:center;margin-top:24px;font-size:14px;color:#a9bfdc}
-footer a{color:#fff}
+footer a{color:#fff;unicode-bidi:isolate}
+bdi{unicode-bidi:isolate}
 .closed{display:none;background:var(--paper);color:var(--ink);border-radius:22px;padding:24px 20px;margin-top:24px;text-align:center}
 .closed h2{font-family:BadgeRuqaa;font-size:40px;margin:0 0 8px}
 html.is-closed .open-only{display:none}
@@ -82,13 +92,13 @@ html.is-closed .closed{display:block}
   <header>
     <img src="../assets/img/logo-uop-sb-white.png" alt="IEEE University of Petra Student Branch" width="125" height="40">
     <div class="lang" role="group" aria-label="Language">
-      <button type="button" data-lang="ar" aria-pressed="true">عربي</button>
-      <button type="button" data-lang="en" aria-pressed="false">English</button>
+      <button type="button" data-lang="ar" lang="ar" aria-pressed="true">عربي</button>
+      <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
     </div>
   </header>
 
   <h1 data-t="title"><span>باج الأوائل</span></h1>
-  <p class="sub" data-t="sub">اعمل الباج تبعك بثواني، ونزّله ستوري</p>
+  <p class="sub open-only" data-t="sub">اعمل الباج تبعك بثواني، ونزّله ستوري</p>
   <span class="chip open-only" data-t="chip">متاح لحد 31/12 بس</span>
 
   <div class="preview open-only"><canvas id="badge" width="1080" height="1920" role="img" aria-label="Badge preview"></canvas></div>
@@ -112,7 +122,7 @@ html.is-closed .closed{display:block}
   <button type="button" class="btn primary open-only" id="share" data-t="share">نزّله ستوري</button>
   <button type="button" class="btn secondary open-only" id="save" data-t="save">احفظ الصورة</button>
 
-  <div class="tip open-only" data-t="tip">لما تنزّله ستوري، اعملنا منشن <b>@ieee.uop</b> وبنسجّل اسمك عنا 💙</div>
+  <div class="tip open-only" data-t="tip">لما تنزّله ستوري، اعملنا منشن <b><bdi dir="ltr">@ieee.uop</bdi></b> وبنسجّل اسمك عنا 💙</div>
 
   <div class="closed">
     <h2 data-t="closedTitle">باج الأوائل سكّر</h2>
@@ -120,7 +130,7 @@ html.is-closed .closed{display:block}
     <a class="btn primary" href="../" data-t="closedBtn">روح على موقع الفرع</a>
   </div>
 
-  <footer><a href="../" data-t="back">موقع IEEE UoP</a> · @ieee.uop</footer>
+  <footer><a href="../" data-t="back">موقع IEEE UoP</a> · <bdi dir="ltr">@ieee.uop</bdi></footer>
 </div>
 
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetText">
@@ -137,12 +147,12 @@ html.is-closed .closed{display:block}
   var UI={
     ar:{title:'<span>باج الأوائل</span>',sub:'اعمل الباج تبعك بثواني، ونزّله ستوري',chip:'متاح لحد 31/12 بس',styleLabel:'اختار الشكل',medal:'ميدالية',card:'كرت',nameLabel:'اسمك',ph:'مثلًا: ليث أحمد',
       photo:'أضف صورتك (اختياري)',remove:'شيل الصورة',privacy:'الصورة اختيارية. الاسم والصورة ما بيطلعوا من تلفونك، ما بنحفظ إشي.',
-      share:'نزّله ستوري',save:'احفظ الصورة',tip:'لما تنزّله ستوري، اعملنا منشن <b>@ieee.uop</b> وبنسجّل اسمك عنا 💙',
+      share:'نزّله ستوري',save:'احفظ الصورة',tip:'لما تنزّله ستوري، اعملنا منشن <b><bdi dir="ltr">@ieee.uop</bdi></b> وبنسجّل اسمك عنا 💙',
       closedTitle:'باج الأوائل سكّر',closedText:'كان متاح لحد 31/12/2026. بس المجتمع لسا مفتوح، وأهلًا فيك بأي وقت.',closedBtn:'روح على موقع الفرع',back:'موقع IEEE UoP',
       sheetText:'اضغط مطوّل على الصورة واختار «حفظ»، وبعدين نزّلها ستوري من إنستغرام.',download:'تنزيل',done:'تمام',needName:'اكتب اسمك أول'},
     en:{title:'<span>The Firsts</span> badge',sub:'Make your badge in seconds and post it to your story',chip:'Open until 31/12 only',styleLabel:'Pick a style',medal:'Medal',card:'Card',nameLabel:'Your name',ph:'e.g. Laith Ahmad',
       photo:'Add your photo (optional)',remove:'Remove photo',privacy:'The photo is optional. Your name and photo never leave your phone; nothing is saved.',
-      share:'Post to story',save:'Save image',tip:'When you post it, mention <b>@ieee.uop</b> and we&#39;ll note your name 💙',
+      share:'Post to story',save:'Save image',tip:'When you post it, mention <b><bdi dir="ltr">@ieee.uop</bdi></b> and we&#39;ll note your name 💙',
       closedTitle:'The Firsts badge is closed',closedText:'It was open until 31/12/2026. The community is still open, and you are always welcome.',closedBtn:'Go to the branch site',back:'IEEE UoP site',
       sheetText:'Press and hold the image and choose “Save”, then post it to your Instagram story.',download:'Download',done:'Done',needName:'Type your name first'}
   };
@@ -188,8 +198,11 @@ html.is-closed .closed{display:block}
   function blob(){return new Promise(function(res){cv.toBlob(res,'image/png');});}
   function needName(){if(state.name.trim())return false;nameI.focus();nameI.placeholder=UI[state.lang].needName;return true;}
   var sheet=document.getElementById('sheet'),sheetImg=document.getElementById('sheetImg'),dl=document.getElementById('dl'),lastUrl=null;
-  function openSheet(b){if(lastUrl)URL.revokeObjectURL(lastUrl);lastUrl=URL.createObjectURL(b);sheetImg.src=lastUrl;dl.href=lastUrl;sheet.classList.add('on');}
-  document.getElementById('closeSheet').addEventListener('click',function(){sheet.classList.remove('on');});
+  var opener=null;
+  function openSheet(b){if(lastUrl)URL.revokeObjectURL(lastUrl);lastUrl=URL.createObjectURL(b);sheetImg.src=lastUrl;dl.href=lastUrl;opener=document.activeElement;sheet.classList.add('on');dl.focus();}
+  function closeSheet(){if(!sheet.classList.contains('on'))return;sheet.classList.remove('on');if(opener&&opener.focus)opener.focus();}
+  document.getElementById('closeSheet').addEventListener('click',closeSheet);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSheet();});
   document.getElementById('share').addEventListener('click',function(){
     if(needName())return;
     blob().then(function(b){
